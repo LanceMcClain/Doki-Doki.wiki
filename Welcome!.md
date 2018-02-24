@@ -1,0 +1,1 @@
+Hello! Welcome to the literature club, here we read books, write poems, and do all sorts of fun things! I'm your club leader, Monika, and I am going to help you write poems! Soon you'll be the best writer out there!
